@@ -48,24 +48,24 @@ The application follows a modular, component-based architecture with clear separ
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                    Frontend (React)                          │
+│                    Frontend (React)                         │
 ├─────────────────────────────────────────────────────────────┤
 │  ┌─────────────┐  ┌─────────────┐  ┌─────────────────────┐  │
 │  │    App.js   │  │ Components  │  │  Configuration      │  │
-│  │ (Main App)  │  │  Library    │  │   System           │  │
+│  │ (Main App)  │  │  Library    │  │   System            │  │
 │  └─────────────┘  └─────────────┘  └─────────────────────┘  │
 ├─────────────────────────────────────────────────────────────┤
 │                     API Layer                               │
 ├─────────────────────────────────────────────────────────────┤
-│  ┌─────────────────────────────────────────────────────────┐ │
-│  │              Backend FastAPI Server                     │ │
-│  │  • Patient Search      • Filter Management             │ │
-│  │  • Resource Discovery  • Data Transformation           │ │
-│  │  • Metadata Endpoints  • Caching Layer                │ │
-│  └─────────────────────────────────────────────────────────┘ │
+│  ┌─────────────────────────────────────────────────────────┐│
+│  │              Backend FastAPI Server                     ││
+│  │  • Patient Search      • Filter Management              ││
+│  │  • Resource Discovery  • Data Transformation            ││
+│  │  • Metadata Endpoints  • Caching Layer                  ││
+│  └─────────────────────────────────────────────────────────┘│
 ├─────────────────────────────────────────────────────────────┤
 │                    FHIR Server                              │
-│                (External FHIR API)                         │
+│                (External FHIR API)                          │
 └─────────────────────────────────────────────────────────────┘
 ```
 
